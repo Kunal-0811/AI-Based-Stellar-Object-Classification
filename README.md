@@ -1,6 +1,6 @@
  🔭 AI-Based Stellar Object Classification
 
-**M.Sc. Data Science (First Year) — Minor Project**
+**M.Sc. Data Science - First Year Project**
 **Savitribai Phule Pune University, Pune | May 2026**
 
 ## 📌 About
@@ -62,8 +62,8 @@ AI-Stellar-Object-Classification/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/shinderiya1912-create/AI_Based_Stellar_Classification.git
-cd AI_Based_Stellar_Classification
+git clone https://github.com/Kunal-0811/AI-Based-Stellar-Object-Classification.git
+cd AI-Based-Stellar-Classification
 ```
 
 ### 2. Install dependencies
